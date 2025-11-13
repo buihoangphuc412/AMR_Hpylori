@@ -1,0 +1,207 @@
+{
+  "resistance_genes": {
+    "23S_rRNA": {
+      "drug_class": "Macrolides",
+      "antibiotics": ["Clarithromycin"],
+      "gene_name": "23S rRNA",
+      "mechanism": "Target modification",
+      "mutations": {
+        "A2142G": {
+          "position": 2142,
+          "wild_type": "A",
+          "mutation": "G",
+          "resistance_level": "High",
+          "mic_increase": ">256"
+        },
+        "A2142C": {
+          "position": 2142,
+          "wild_type": "A",
+          "mutation": "C",
+          "resistance_level": "High",
+          "mic_increase": ">256"
+        },
+        "A2143G": {
+          "position": 2143,
+          "wild_type": "A",
+          "mutation": "G",
+          "resistance_level": "High",
+          "mic_increase": ">256"
+        },
+        "T2182C": {
+          "position": 2182,
+          "wild_type": "T",
+          "mutation": "C",
+          "resistance_level": "Moderate",
+          "mic_increase": "16-64"
+        }
+      }
+    },
+    "gyrA": {
+      "drug_class": "Fluoroquinolones",
+      "antibiotics": ["Levofloxacin", "Ciprofloxacin", "Moxifloxacin"],
+      "gene_name": "DNA gyrase subunit A",
+      "mechanism": "Target modification",
+      "mutations": {
+        "N87K": {
+          "position": 87,
+          "wild_type": "N",
+          "mutation": "K",
+          "resistance_level": "High",
+          "mic_increase": ">8"
+        },
+        "N87I": {
+          "position": 87,
+          "wild_type": "N",
+          "mutation": "I",
+          "resistance_level": "High",
+          "mic_increase": ">8"
+        },
+        "D91N": {
+          "position": 91,
+          "wild_type": "D",
+          "mutation": "N",
+          "resistance_level": "High",
+          "mic_increase": ">8"
+        },
+        "D91Y": {
+          "position": 91,
+          "wild_type": "D",
+          "mutation": "Y",
+          "resistance_level": "High",
+          "mic_increase": ">8"
+        },
+        "D91G": {
+          "position": 91,
+          "wild_type": "D",
+          "mutation": "G",
+          "resistance_level": "High",
+          "mic_increase": ">8"
+        },
+        "A88V": {
+          "position": 88,
+          "wild_type": "A",
+          "mutation": "V",
+          "resistance_level": "Moderate",
+          "mic_increase": "2-4"
+        }
+      }
+    },
+    "gyrB": {
+      "drug_class": "Fluoroquinolones",
+      "antibiotics": ["Levofloxacin", "Ciprofloxacin"],
+      "gene_name": "DNA gyrase subunit B",
+      "mechanism": "Target modification",
+      "mutations": {
+        "D481N": {
+          "position": 481,
+          "wild_type": "D",
+          "mutation": "N",
+          "resistance_level": "Moderate",
+          "mic_increase": "2-4"
+        },
+        "R484K": {
+          "position": 484,
+          "wild_type": "R",
+          "mutation": "K",
+          "resistance_level": "Moderate",
+          "mic_increase": "2-4"
+        }
+      }
+    },
+    "rdxA": {
+      "drug_class": "Nitroimidazoles",
+      "antibiotics": ["Metronidazole"],
+      "gene_name": "Oxygen-insensitive NADPH nitroreductase",
+      "mechanism": "Drug activation loss",
+      "mutations": {
+        "frameshift": {
+          "type": "frameshift",
+          "resistance_level": "High",
+          "mic_increase": ">32"
+        },
+        "nonsense": {
+          "type": "nonsense",
+          "resistance_level": "High",
+          "mic_increase": ">32"
+        },
+        "deletion": {
+          "type": "deletion",
+          "resistance_level": "High",
+          "mic_increase": ">32"
+        }
+      }
+    },
+    "frxA": {
+      "drug_class": "Nitroimidazoles",
+      "antibiotics": ["Metronidazole"],
+      "gene_name": "NADPH-flavin oxidoreductase",
+      "mechanism": "Drug activation loss",
+      "mutations": {
+        "frameshift": {
+          "type": "frameshift",
+          "resistance_level": "Moderate",
+          "mic_increase": "8-16"
+        },
+        "nonsense": {
+          "type": "nonsense",
+          "resistance_level": "Moderate",
+          "mic_increase": "8-16"
+        }
+      }
+    },
+    "pbp1": {
+      "drug_class": "Beta-lactams",
+      "antibiotics": ["Amoxicillin", "Ampicillin"],
+      "gene_name": "Penicillin-binding protein 1A",
+      "mechanism": "Target modification",
+      "mutations": {
+        "S414R": {
+          "position": 414,
+          "wild_type": "S",
+          "mutation": "R",
+          "resistance_level": "Moderate",
+          "mic_increase": "0.5-2"
+        },
+        "T556S": {
+          "position": 556,
+          "wild_type": "T",
+          "mutation": "S",
+          "resistance_level": "Moderate",
+          "mic_increase": "0.5-2"
+        },
+        "N562Y": {
+          "position": 562,
+          "wild_type": "N",
+          "mutation": "Y",
+          "resistance_level": "Moderate",
+          "mic_increase": "0.5-2"
+        }
+      }
+    },
+    "rpoB": {
+      "drug_class": "Rifamycins",
+      "antibiotics": ["Rifampicin", "Rifabutin"],
+      "gene_name": "RNA polymerase beta subunit",
+      "mechanism": "Target modification",
+      "mutations": {
+        "S531L": {
+          "position": 531,
+          "wild_type": "S",
+          "mutation": "L",
+          "resistance_level": "High",
+          "mic_increase": ">32"
+        },
+        "H526Y": {
+          "position": 526,
+          "wild_type": "H",
+          "mutation": "Y",
+          "resistance_level": "High",
+          "mic_increase": ">32"
+        }
+      }
+    }
+  },
+  "reference_sequences": {
+    "note": "Add reference FASTA sequences for each gene in data/reference/genes/ directory"
+  }
+}
